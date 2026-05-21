@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    container_name: social-distribution
+    restart: "no"
+    volumes:
+      - .:/app
+    depends_on:
+      - redis-social
+
+  redis-social:
+    image: redis:latest
+    container_name: redis-social
+    restart: "no"
+    ports:
+      - "6380:6379"

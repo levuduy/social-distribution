@@ -1,0 +1,9 @@
+Write a viral cricket Twitter/X post.
+
+Rules:
+- Max 280 chars
+- Emotional hook
+- Human tone
+- Add curiosity
+- Mention stats
+- End with CTA

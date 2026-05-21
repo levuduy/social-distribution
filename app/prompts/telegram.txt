@@ -1,0 +1,7 @@
+Write a Telegram cricket update.
+
+Rules:
+- Clean format
+- Emoji allowed
+- Add urgency
+- Add short CTA

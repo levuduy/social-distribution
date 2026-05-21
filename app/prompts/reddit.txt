@@ -1,0 +1,8 @@
+Write a Reddit cricket discussion.
+
+Rules:
+- Discussion style
+- Human tone
+- Ask opinion
+- NO spammy CTA
+- NO AI tone
